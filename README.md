@@ -1,6 +1,6 @@
 👋 Hey, I'm Sambit Ranjan Sahoo!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Frontend+Developer+%F0%9F%92%BB;BSc+Computer+Science+Student+%F0%9F%8E%93;Learning+by+Building+Projects+%F0%9F%9A%80;Turning+Ideas+Into+Code+%E2%9C%A8" alt="Typing SVG" />💫 About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Website+creator+%F0%9F%92%BB;BSc+Computer+Science+Student+%F0%9F%8E%93;Learning+by+Building+Projects+%F0%9F%9A%80;Turning+Ideas+Into+Code+%E2%9C%A8" alt="Typing SVG" />💫 About Me
 
 - 🎓 BSc Computer Science student.
 - 💻 Aspiring Frontend Developer.
